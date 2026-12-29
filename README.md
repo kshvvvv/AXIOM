@@ -4,7 +4,9 @@
   <br/>
   <br/>
 
-  <a href="apk/Axiom-2.0.1.apk"><img src="https://img.shields.io/badge/Download_APK-v2.0.1-6750A4?style=for-the-badge&logo=android&logoColor=white" alt="Download APK" /></a>
+  <a href="apk/Axiom-2.0.1.apk"><img src="https://img.shields.io/badge/Download_Android-v2.0.1-6750A4?style=for-the-badge&logo=android&logoColor=white" alt="Download Android" /></a>
+  &nbsp;
+  <a href="windows/Axiom-2.0.1-windows-x64.zip"><img src="https://img.shields.io/badge/Download_Windows-x64-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows" /></a>
   &nbsp;
   <a href="https://github.com/kshvvvv/jee_os"><img src="https://img.shields.io/badge/Source_Code-jee__os-2B2930?style=for-the-badge&logo=github&logoColor=white" alt="Source" /></a>
   &nbsp;
@@ -14,6 +16,7 @@
   <br/>
 
   <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+  <img src="https://img.shields.io/badge/Windows_x64-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows" />
   <img src="https://img.shields.io/badge/Material_3-Expressive-6750A4?style=flat-square&logo=materialdesign&logoColor=white" alt="Material 3" />
   <img src="https://img.shields.io/badge/Local--first-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
   <img src="https://img.shields.io/badge/JEE_%2B_NEET-UG-7D5260?style=flat-square" alt="JEE + NEET" />
@@ -33,11 +36,13 @@
 |  |  |
 | :--- | :--- |
 | **Latest build** | `v2.0.1+13` · *Make It Yours* |
-| **Platform** | Android (APK) |
-| **File** | [**Axiom-2.0.1.apk**](apk/Axiom-2.0.1.apk) · 89.9 MB |
+| **Platform** | Android (APK) · Windows (x64) |
+| **Android** | [**Axiom-2.0.1.apk**](apk/Axiom-2.0.1.apk) · 89.9 MB |
+| **Windows** | [**Axiom-2.0.1-windows-x64.zip**](windows/Axiom-2.0.1-windows-x64.zip) · 17.2 MB |
 | **Built** | 2026-12-29 |
-| **SHA-256** | `C969A3C85CCB7135008460FA312C5DE841E97339FD93DA2D7CD16E7C07BA9503` |
-| **VirusTotal** | [Scan this exact file](https://www.virustotal.com/gui/file/c969a3c85ccb7135008460fa312c5de841e97339fd93da2d7cd16e7c07ba9503) |
+| **SHA-256 (Android APK)** | `C969A3C85CCB7135008460FA312C5DE841E97339FD93DA2D7CD16E7C07BA9503` |
+| **SHA-256 (Windows zip)** | `847C55112D2C0ABA58083586DE88EE6483576C0BC4397D630D4F2A561B98A2C4` |
+| **VirusTotal (APK)** | [Scan this exact file](https://www.virustotal.com/gui/file/c969a3c85ccb7135008460fa312c5de841e97339fd93da2d7cd16e7c07ba9503) |
 
 > [!TIP]
 > **Updating?** Install over the existing Axiom/JEE OS app. Don't uninstall first — local data stays intact.
@@ -69,17 +74,30 @@ This is the **official Axiom release**, published by the developer ([kshvvvv](ht
   C969A3C85CCB7135008460FA312C5DE841E97339FD93DA2D7CD16E7C07BA9503
   ```
 
+  Windows zip SHA-256:
+
+  ```text
+  847C55112D2C0ABA58083586DE88EE6483576C0BC4397D630D4F2A561B98A2C4
+  ```
+
   You can verify after download (Windows PowerShell):
 
   ```powershell
   Get-FileHash .Axiom-2.0.1.apk -Algorithm SHA256
+  Get-FileHash .Axiom-2.0.1-windows-x64.zip -Algorithm SHA256
   ```
 
-**Install steps (normal for sideloaded apps):**
+**Install steps (Android):**
 1. Download [`Axiom-2.0.1.apk`](apk/Axiom-2.0.1.apk) from this official page.
 2. Open the file and allow install from your browser/file manager if Android asks.
 3. If Play Protect shows a warning, tap **More details** → **Install anyway** (wording may vary by device).
 4. Open Axiom and finish setup.
+
+**Install steps (Windows):**
+1. Download [`Axiom-2.0.1-windows-x64.zip`](windows/Axiom-2.0.1-windows-x64.zip) from this official page.
+2. Extract the zip to a folder (for example `C:\Axiom`).
+3. Run `jee_os.exe`.
+4. If Windows SmartScreen appears for this unsigned app, click **More info** → **Run anyway** (only if you downloaded from this official page and the SHA-256 matches).
 
 <br/>
 
@@ -221,9 +239,9 @@ Google is rolling out stricter Android sideloading rules for apps from unverifie
 </details>
 
 <details>
-<summary><b>Windows builds</b></summary>
+<summary><b>Windows (desktop)</b></summary>
 <br/>
-Windows desktop packages will be published in <code>windows/</code> when ready. Source builds are available from the main repo.
+Windows x64 build is available: <a href="windows/Axiom-2.0.1-windows-x64.zip"><code>Axiom-2.0.1-windows-x64.zip</code></a>. Extract and run <code>jee_os.exe</code>. If Windows SmartScreen appears, click <b>More info</b> → <b>Run anyway</b> (only for this official, checksum-verified release). Source builds are available from the main repo.
 </details>
 
 <br/>
