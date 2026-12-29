@@ -38,6 +38,7 @@
 | **Built** | 2026-12-29 |
 | **AI limit** | 10–15 AI requests/day (this build) |
 | **SHA-256** | `1FE77BEE8EA3DDA0750F764F24EF9D892CBC11F21FE68F23CD1AA178B20C73BC` |
+| **VirusTotal** | [0/57 detections](https://www.virustotal.com/gui/file/1fe77bee8ea3dda0750f764f24ef9d892cbc11f21fe68f23cd1aa178b20c73bc) — no security vendors flagged this file as malicious |
 
 > [!TIP]
 > **Updating?** Install over the existing Axiom/JEE OS app. Don't uninstall first — local data stays intact.
@@ -50,6 +51,7 @@ This is the **official Axiom release**, published by the developer ([kshvvvv](ht
 
 - **Official source only.** Download Axiom only from this GitHub release page/repo. Do not install copies sent from random links or reuploads.
 - **Why Android shows “unsafe / unverified”.** Android shows this warning for apps installed outside the Play Store (sideloaded APKs). It does **not** mean this file is malware — it means it wasn’t installed through Play.
+- **VirusTotal scan.** This exact APK was scanned on VirusTotal: [**0/57 detections**](https://www.virustotal.com/gui/file/1fe77bee8ea3dda0750f764f24ef9d892cbc11f21fe68f23cd1aa178b20c73bc) (no security vendors flagged it as malicious).
 - **Verified file.** The official APK for this release is `Axiom-2.0.0.apk` with this SHA-256 checksum:
 
   ```text
