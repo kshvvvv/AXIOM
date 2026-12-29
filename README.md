@@ -191,6 +191,23 @@ Android/Play Protect shows this warning for apps installed outside the Google Pl
 </details>
 
 <details>
+<summary><b>Upcoming Android change: 24-hour wait for unverified APK installs</b></summary>
+<br/>
+
+Google is rolling out stricter Android sideloading rules for apps from unverified developers. On affected devices/Android versions, first-time APK installs from unverified developers may require extra steps:
+
+1. Enable **Developer options** on your phone.
+2. Go to **Settings → System → Developer options**.
+3. Turn on **Allow apps from unverified developers**.
+4. Restart your phone.
+5. Wait **24 hours**, then confirm the change when Android asks again.
+6. Install the APK. You may then allow these installs for **7 days** or **indefinitely** (depending on Android).
+
+**Important:** this is an Android/Google policy change, not an Axiom issue. The exact steps and timing may vary by Android version/device and may change as Google rolls this out. If you see this flow, make sure you’re installing the official Axiom APK from this page and that the SHA-256 checksum matches before installing.
+
+</details>
+
+<details>
 <summary><b>Windows builds</b></summary>
 <br/>
 Windows desktop packages will be published in <code>windows/</code> when ready. Source builds are available from the main repo.
