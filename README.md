@@ -160,6 +160,25 @@ This is the **official Axiom release**, published by the developer ([kshvvvv](ht
 4. Open Axiom and finish the first-run setup.
 
 <details>
+<summary><b>First time installing an APK? (step-by-step)</b></summary>
+<br/>
+
+If you’ve never installed an app outside the Play Store, Android will show a few safety prompts. This is normal.
+
+1. **Download the official APK** from this page: [`Axiom-2.0.0.apk`](apk/Axiom-2.0.0.apk).
+2. **Open the downloaded file** (from Chrome/your browser’s downloads, or Files).
+3. **Allow installs from that app** (one-time permission). Android may say something like *“For your security, your phone isn’t allowed to install unknown apps from this source.”* Tap **Settings** → enable **Allow from this source** → go back.
+4. **Play Protect may scan the app.** You might see *“Scanning app…”*, *“App scan recommended”*, or a similar Play Protect screen. This is Google’s automatic check for sideloaded apps.
+   - If you see **Install** / **Install anyway**, you can continue.
+   - If you see **More details**, tap it, then choose **Install anyway** (wording varies by device).
+   - If Play Protect asks to **send the app for review/scanning**, that’s a Google Play Protect process (not controlled by Axiom). You can follow the on-screen option to scan/review, or install only if you trust the source. Always confirm the SHA-256 checksum above matches the official file.
+5. **Open Axiom** and finish setup.
+
+**Only install Axiom from this official release page.** If the checksum doesn’t match, delete the file and download it again from here.
+
+</details>
+
+<details>
 <summary><b>Updating from a previous version</b></summary>
 <br/>
 Install the new APK over the existing app (same package). Your local data is preserved. Do <b>not</b> uninstall first unless you intentionally want a clean slate.
