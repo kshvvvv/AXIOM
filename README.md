@@ -41,7 +41,7 @@
 | **Windows** | [**Axiom-2.0.1-windows-x64.zip**](windows/Axiom-2.0.1-windows-x64.zip) · 17.2 MB |
 | **Built** | 2026-12-29 |
 | **SHA-256 (Android APK)** | `C969A3C85CCB7135008460FA312C5DE841E97339FD93DA2D7CD16E7C07BA9503` |
-| **SHA-256 (Windows zip)** | `847C55112D2C0ABA58083586DE88EE6483576C0BC4397D630D4F2A561B98A2C4` |
+| **SHA-256 (Windows zip)** | `825B3C260450B7D31E80A8C3869D43E3025236E4954545EBD810DFE31D8013ED` |
 | **VirusTotal (APK)** | [Scan this exact file](https://www.virustotal.com/gui/file/c969a3c85ccb7135008460fa312c5de841e97339fd93da2d7cd16e7c07ba9503) |
 
 > [!TIP]
@@ -96,7 +96,7 @@ This is the **official Axiom release**, published by the developer ([kshvvvv](ht
 **Install steps (Windows):**
 1. Download [`Axiom-2.0.1-windows-x64.zip`](windows/Axiom-2.0.1-windows-x64.zip) from this official page.
 2. Extract the zip to a folder (for example `C:\Axiom`).
-3. Run `jee_os.exe`.
+3. Run `Axiom.exe`.
 4. If Windows SmartScreen appears for this unsigned app, click **More info** → **Run anyway** (only if you downloaded from this official page and the SHA-256 matches).
 
 <br/>
@@ -241,7 +241,7 @@ Google is rolling out stricter Android sideloading rules for apps from unverifie
 <details>
 <summary><b>Windows (desktop)</b></summary>
 <br/>
-Windows x64 build is available: <a href="windows/Axiom-2.0.1-windows-x64.zip"><code>Axiom-2.0.1-windows-x64.zip</code></a>. Extract and run <code>jee_os.exe</code>. If Windows SmartScreen appears, click <b>More info</b> → <b>Run anyway</b> (only for this official, checksum-verified release). Source builds are available from the main repo.
+Windows x64 build is available: <a href="windows/Axiom-2.0.1-windows-x64.zip"><code>Axiom-2.0.1-windows-x64.zip</code></a>. Extract and run <code>Axiom.exe</code>. If Windows SmartScreen appears, click <b>More info</b> → <b>Run anyway</b> (only for this official, checksum-verified release). Source builds are available from the main repo.
 </details>
 
 <br/>
