@@ -41,7 +41,7 @@
 | **Windows** | [**Axiom-2.0.1-windows-x64.zip**](windows/Axiom-2.0.1-windows-x64.zip) · 17.2 MB |
 | **Built** | 2026-12-29 |
 | **SHA-256 (Android APK)** | `C969A3C85CCB7135008460FA312C5DE841E97339FD93DA2D7CD16E7C07BA9503` |
-| **SHA-256 (Windows zip)** | `825B3C260450B7D31E80A8C3869D43E3025236E4954545EBD810DFE31D8013ED` |
+| **SHA-256 (Windows zip)** | `F0DA34255A415021984AC603F22A0D645A06B28EBF424576B1A08D624A544D9A` |
 | **VirusTotal (APK)** | [Scan this exact file](https://www.virustotal.com/gui/file/c969a3c85ccb7135008460fa312c5de841e97339fd93da2d7cd16e7c07ba9503) |
 
 > [!TIP]
