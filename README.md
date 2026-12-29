@@ -17,6 +17,7 @@
   <img src="https://img.shields.io/badge/Material_3-Expressive-6750A4?style=flat-square&logo=materialdesign&logoColor=white" alt="Material 3" />
   <img src="https://img.shields.io/badge/Local--first-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
   <img src="https://img.shields.io/badge/AI-10--15_req%2Fday-7D5260?style=flat-square" alt="AI limit" />
+  <img src="https://img.shields.io/badge/Official_Build-verified-2ea043?style=flat-square&logo=checkmarx&logoColor=white" alt="Official build" />
   <img src="https://img.shields.io/badge/License-Proprietary-4A4458?style=flat-square" alt="License" />
 
 </div>
@@ -36,9 +37,36 @@
 | **File** | [**Axiom-2.0.0.apk**](apk/Axiom-2.0.0.apk) · 89.9 MB |
 | **Built** | 2026-12-29 |
 | **AI limit** | 10–15 AI requests/day (this build) |
+| **SHA-256** | `1FE77BEE8EA3DDA0750F764F24EF9D892CBC11F21FE68F23CD1AA178B20C73BC` |
 
 > [!TIP]
 > **Updating?** Install over the existing Axiom/JEE OS app. Don't uninstall first — local data stays intact.
+
+<br/>
+
+## Official & safe download
+
+This is the **official Axiom release**, published by the developer ([kshvvvv](https://github.com/kshvvvv)) from the source repo [kshvvvv/jee_os](https://github.com/kshvvvv/jee_os).
+
+- **Official source only.** Download Axiom only from this GitHub release page/repo. Do not install copies sent from random links or reuploads.
+- **Why Android shows “unsafe / unverified”.** Android shows this warning for apps installed outside the Play Store (sideloaded APKs). It does **not** mean this file is malware — it means it wasn’t installed through Play.
+- **Verified file.** The official APK for this release is `Axiom-2.0.0.apk` with this SHA-256 checksum:
+
+  ```text
+  1FE77BEE8EA3DDA0750F764F24EF9D892CBC11F21FE68F23CD1AA178B20C73BC
+  ```
+
+  You can verify after download (Windows PowerShell):
+
+  ```powershell
+  Get-FileHash .\Axiom-2.0.0.apk -Algorithm SHA256
+  ```
+
+**Install steps (normal for sideloaded apps):**
+1. Download [`Axiom-2.0.0.apk`](apk/Axiom-2.0.0.apk) from this official page.
+2. Open the file and allow install from your browser/file manager if Android asks.
+3. If Play Protect shows a warning, tap **More details** → **Install anyway** (wording may vary by device).
+4. Open Axiom and finish setup.
 
 <br/>
 
@@ -126,14 +154,21 @@
 
 ## Install
 
-1. On your Android phone, download **[`Axiom-2.0.0.apk`](apk/Axiom-2.0.0.apk)**.
+1. On your Android phone, download **[`Axiom-2.0.0.apk`](apk/Axiom-2.0.0.apk)** from this official page.
 2. Tap the downloaded file and allow installs from your browser/file manager if Android asks.
-3. Open Axiom and finish the first-run setup.
+3. If Play Protect warns you, tap **More details** → **Install anyway** (this is normal for apps outside Play Store).
+4. Open Axiom and finish the first-run setup.
 
 <details>
 <summary><b>Updating from a previous version</b></summary>
 <br/>
 Install the new APK over the existing app (same package). Your local data is preserved. Do <b>not</b> uninstall first unless you intentionally want a clean slate.
+</details>
+
+<details>
+<summary><b>Why does Android say “unsafe” or “unverified”?</b></summary>
+<br/>
+Android/Play Protect shows this warning for apps installed outside the Google Play Store. Axiom is distributed directly from this official GitHub release page, so the warning is expected. Verify the SHA-256 checksum above to confirm you have the official file.
 </details>
 
 <details>
