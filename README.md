@@ -1,14 +1,14 @@
 <div align="center">
-  <img src="assets/hero.png" alt="Axiom — The study OS for JEE" width="100%" />
+  <img src="assets/hero.png" alt="Axiom — The study OS for JEE & NEET" width="100%" />
 
   <br/>
   <br/>
 
-  <a href="apk/Axiom-2.0.0.apk"><img src="https://img.shields.io/badge/Download_APK-v2.0.0-6750A4?style=for-the-badge&logo=android&logoColor=white" alt="Download APK" /></a>
+  <a href="apk/Axiom-2.0.1.apk"><img src="https://img.shields.io/badge/Download_APK-v2.0.1-6750A4?style=for-the-badge&logo=android&logoColor=white" alt="Download APK" /></a>
   &nbsp;
   <a href="https://github.com/kshvvvv/jee_os"><img src="https://img.shields.io/badge/Source_Code-jee__os-2B2930?style=for-the-badge&logo=github&logoColor=white" alt="Source" /></a>
   &nbsp;
-  <a href="https://github.com/kshvvvv/AXIOM/releases/tag/v2.0.0"><img src="https://img.shields.io/badge/Release_Notes-v2.0.0-49454F?style=for-the-badge&logo=github&logoColor=white" alt="Release" /></a>
+  <a href="https://github.com/kshvvvv/AXIOM/releases/tag/v2.0.1"><img src="https://img.shields.io/badge/Release_Notes-v2.0.1-49454F?style=for-the-badge&logo=github&logoColor=white" alt="Release" /></a>
 
   <br/>
   <br/>
@@ -16,7 +16,7 @@
   <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
   <img src="https://img.shields.io/badge/Material_3-Expressive-6750A4?style=flat-square&logo=materialdesign&logoColor=white" alt="Material 3" />
   <img src="https://img.shields.io/badge/Local--first-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/AI-10--15_req%2Fday-7D5260?style=flat-square" alt="AI limit" />
+  <img src="https://img.shields.io/badge/JEE_%2B_NEET-UG-7D5260?style=flat-square" alt="JEE + NEET" />
   <img src="https://img.shields.io/badge/Official_Build-verified-2ea043?style=flat-square&logo=checkmarx&logoColor=white" alt="Official build" />
   <img src="https://img.shields.io/badge/License-Proprietary-4A4458?style=flat-square" alt="License" />
 
@@ -24,7 +24,7 @@
 
 <br/>
 
-> **Axiom** is a personal study operating system for JEE Main + JEE Advanced. Plan your week, protect your focus, and master the syllabus — in one calm, offline-first app.
+> **Axiom** is a personal study operating system for JEE Main, JEE Advanced & NEET UG. Plan your week, protect your focus, and master the syllabus — in one calm, offline-first app.
 
 <br/>
 
@@ -32,16 +32,28 @@
 
 |  |  |
 | :--- | :--- |
-| **Latest build** | `v2.0.0+12` · *Axiom Material* |
+| **Latest build** | `v2.0.1+13` · *Make It Yours* |
 | **Platform** | Android (APK) |
-| **File** | [**Axiom-2.0.0.apk**](apk/Axiom-2.0.0.apk) · 89.9 MB |
+| **File** | [**Axiom-2.0.1.apk**](apk/Axiom-2.0.1.apk) · 89.9 MB |
 | **Built** | 2026-12-29 |
-| **AI limit** | 10–15 AI requests/day (this build) |
-| **SHA-256** | `1FE77BEE8EA3DDA0750F764F24EF9D892CBC11F21FE68F23CD1AA178B20C73BC` |
-| **VirusTotal** | [0/57 detections](https://www.virustotal.com/gui/file/1fe77bee8ea3dda0750f764f24ef9d892cbc11f21fe68f23cd1aa178b20c73bc) — no security vendors flagged this file as malicious |
+| **SHA-256** | `C969A3C85CCB7135008460FA312C5DE841E97339FD93DA2D7CD16E7C07BA9503` |
+| **VirusTotal** | [Scan this exact file](https://www.virustotal.com/gui/file/c969a3c85ccb7135008460fa312c5de841e97339fd93da2d7cd16e7c07ba9503) |
 
 > [!TIP]
 > **Updating?** Install over the existing Axiom/JEE OS app. Don't uninstall first — local data stays intact.
+
+<details>
+<summary><b>Previous release (v2.0.0) — permanent hash</b></summary>
+<br/>
+
+|  |  |
+| :--- | :--- |
+| **Build** | `v2.0.0+12` · *Axiom Material* |
+| **File** | [Axiom-2.0.0.apk](apk/Axiom-2.0.0.apk) · 89.9 MB |
+| **SHA-256** | `1FE77BEE8EA3DDA0750F764F24EF9D892CBC11F21FE68F23CD1AA178B20C73BC` |
+| **VirusTotal** | [0/57 detections](https://www.virustotal.com/gui/file/1fe77bee8ea3dda0750f764f24ef9d892cbc11f21fe68f23cd1aa178b20c73bc) |
+
+</details>
 
 <br/>
 
@@ -51,21 +63,20 @@ This is the **official Axiom release**, published by the developer ([kshvvvv](ht
 
 - **Official source only.** Download Axiom only from this GitHub release page/repo. Do not install copies sent from random links or reuploads.
 - **Why Android shows “unsafe / unverified”.** Android shows this warning for apps installed outside the Play Store (sideloaded APKs). It does **not** mean this file is malware — it means it wasn’t installed through Play.
-- **VirusTotal scan.** This exact APK was scanned on VirusTotal: [**0/57 detections**](https://www.virustotal.com/gui/file/1fe77bee8ea3dda0750f764f24ef9d892cbc11f21fe68f23cd1aa178b20c73bc) (no security vendors flagged it as malicious).
-- **Verified file.** The official APK for this release is `Axiom-2.0.0.apk` with this SHA-256 checksum:
+- **Verify the file.** The official APK for this release is `Axiom-2.0.1.apk` with this SHA-256 checksum:
 
   ```text
-  1FE77BEE8EA3DDA0750F764F24EF9D892CBC11F21FE68F23CD1AA178B20C73BC
+  C969A3C85CCB7135008460FA312C5DE841E97339FD93DA2D7CD16E7C07BA9503
   ```
 
   You can verify after download (Windows PowerShell):
 
   ```powershell
-  Get-FileHash .\Axiom-2.0.0.apk -Algorithm SHA256
+  Get-FileHash .Axiom-2.0.1.apk -Algorithm SHA256
   ```
 
 **Install steps (normal for sideloaded apps):**
-1. Download [`Axiom-2.0.0.apk`](apk/Axiom-2.0.0.apk) from this official page.
+1. Download [`Axiom-2.0.1.apk`](apk/Axiom-2.0.1.apk) from this official page.
 2. Open the file and allow install from your browser/file manager if Android asks.
 3. If Play Protect shows a warning, tap **More details** → **Install anyway** (wording may vary by device).
 4. Open Axiom and finish setup.
@@ -88,7 +99,7 @@ This is the **official Axiom release**, published by the developer ([kshvvvv](ht
   <tr>
     <td width="50%" valign="top">
       <h3>🧠 &nbsp;Master, don't just study</h3>
-      Full JEE syllabus, mock diagnostics, SM-2 spaced repetition for mistakes & flashcards, PYQ tracking, and readiness signals.
+      Full JEE + NEET UG syllabus, mock diagnostics, SM-2 spaced repetition for mistakes & flashcards, PYQ tracking, and readiness signals.
     </td>
     <td width="50%" valign="top">
       <h3>🤖 &nbsp;AI that respects your work</h3>
@@ -147,7 +158,7 @@ This is the **official Axiom release**, published by the developer ([kshvvvv](ht
 | :--- | :--- |
 | **Planner** | Day/Week timetable · routines · load guard · week planning drafts · quick-add & batch actions |
 | **Focus** | Pomodoro timer · foreground service · session notes · distraction & pause reasons · ambient sound |
-| **Academics** | JEE Main + Advanced syllabus · mock diagnostics · mistake → SRS loop · flashcards/formulas · PYQs |
+| **Academics** | JEE Main + Advanced + NEET UG syllabus · mock diagnostics · mistake → SRS loop · flashcards/formulas · PYQs |
 | **Companion** | Chat · memory with permissions · streaming responses · transparency log |
 | **Insights** | Streaks · 12-week heatmap · focus windows · estimate-vs-actual · weekly review |
 | **Widgets** | Countdown · check-in · revisions · study hours · Material 3 dark surfaces |
@@ -156,7 +167,7 @@ This is the **official Axiom release**, published by the developer ([kshvvvv](ht
 
 ## Install
 
-1. On your Android phone, download **[`Axiom-2.0.0.apk`](apk/Axiom-2.0.0.apk)** from this official page.
+1. On your Android phone, download **[`Axiom-2.0.1.apk`](apk/Axiom-2.0.1.apk)** from this official page.
 2. Tap the downloaded file and allow installs from your browser/file manager if Android asks.
 3. If Play Protect warns you, tap **More details** → **Install anyway** (this is normal for apps outside Play Store).
 4. Open Axiom and finish the first-run setup.
@@ -167,7 +178,7 @@ This is the **official Axiom release**, published by the developer ([kshvvvv](ht
 
 If you’ve never installed an app outside the Play Store, Android will show a few safety prompts. This is normal.
 
-1. **Download the official APK** from this page: [`Axiom-2.0.0.apk`](apk/Axiom-2.0.0.apk).
+1. **Download the official APK** from this page: [`Axiom-2.0.1.apk`](apk/Axiom-2.0.1.apk).
 2. **Open the downloaded file** (from Chrome/your browser’s downloads, or Files).
 3. **Allow installs from that app** (one-time permission). Android may say something like *“For your security, your phone isn’t allowed to install unknown apps from this source.”* Tap **Settings** → enable **Allow from this source** → go back.
 4. **Play Protect may scan the app.** You might see *“Scanning app…”*, *“App scan recommended”*, or a similar Play Protect screen. This is Google’s automatic check for sideloaded apps.
@@ -222,7 +233,8 @@ Windows desktop packages will be published in <code>windows/</code> when ready. 
 This repository hosts **release binaries only**.
 
 - Source & development: **[kshvvvv/jee_os](https://github.com/kshvvvv/jee_os)**
-- Releases: **[v2.0.0](https://github.com/kshvvvv/AXIOM/releases/tag/v2.0.0)**
+- Latest release: **[v2.0.1 — Make It Yours](https://github.com/kshvvvv/AXIOM/releases/tag/v2.0.1)**
+- Previous releases: [v2.0.0 — Axiom Material](https://github.com/kshvvvv/AXIOM/releases/tag/v2.0.0)
 
 <br/>
 
@@ -238,5 +250,5 @@ No permission is granted to copy, modify, redistribute, reverse engineer, or exp
 <div align="center">
   <sub><b>Axiom</b> · study, mastered.</sub>
   <br/>
-  <sub>© 2026 kshvvvv · <a href="https://github.com/kshvvvv/jee_os">source</a> · <a href="https://github.com/kshvvvv/AXIOM/releases/tag/v2.0.0">latest release</a></sub>
+  <sub>© 2026 kshvvvv · <a href="https://github.com/kshvvvv/jee_os">source</a> · <a href="https://github.com/kshvvvv/AXIOM/releases/tag/v2.0.1">latest release</a></sub>
 </div>
